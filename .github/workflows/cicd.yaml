@@ -6,8 +6,9 @@ on:
     paths-ignore:
       - 'README.md'
       - 'docs/**'
-      - 'readme_images/**'  
-  workflow_dispatch:
+      - 'readme_images/**'
+      - '.gitignore'
+      - '**/.DS_Store'
 
 jobs:
   Continuous-Integration:
